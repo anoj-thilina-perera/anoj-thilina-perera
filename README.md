@@ -43,7 +43,7 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 
 ## 🧩 Projects under Zion Tech
 
-Tools I design, build and maintain under my own brand, Zion Tech, in my own time. Both are free on the Visual Studio Marketplace.
+Tools I design, build and maintain under my own brand, Zion Tech, in my own time. All are free on the Visual Studio Marketplace.
 
 <table>
 <tr>
@@ -83,6 +83,30 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 - All data stays in the customer's own Azure DevOps organisation, with backup and restore and a dark mode.
 
 <img src="assets/zion-time-tracker/report.png" width="100%" alt="The Zion Time Tracker report with filters, summary cards and hours by cost centre and product, using sample data">
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/zion-mail-viewer/logo.png" width="56" height="56" alt="Zion Mail Viewer icon">
+
+### Zion Mail Viewer
+
+**Read `.eml` and Outlook `.msg` email files inside VS Code, safely.**
+
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-007ACC)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-mail-viewer)
+[![Source on GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/anoj-thilina-perera/zion-mail-viewer)
+![MIT licence](https://img.shields.io/badge/licence-MIT-2ea44f)
+
+- Shows the sender, recipients, formatted message and attachments; attached emails open in the viewer too.
+- Built for safety: email HTML is cleaned and sandboxed so scripts never run, internet pictures stay blocked until you allow them, and links show their real address before opening.
+- Written from scratch in TypeScript, with unit tests and the same approval-gated release pipeline.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/zion-mail-viewer/email.png" width="100%" alt="An email opened in Zion Mail Viewer, with its sender, three attachments, a privacy banner and the formatted message, using made-up people">
 
 </td>
 </tr>
