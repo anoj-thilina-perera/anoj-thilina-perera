@@ -7,6 +7,7 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-thilina--perera-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thilina-perera)
 ![Location](https://img.shields.io/badge/Based%20in-Sri%20Lanka-2ea44f)
 ![Experience](https://img.shields.io/badge/Experience-15%2B%20years-6f42c1)
+[![Zion Tech](https://img.shields.io/badge/Zion%20Tech-my%20extensions-E95109)](https://marketplace.visualstudio.com/publishers/zion-tech)
 
 ---
 
@@ -37,6 +38,55 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 ## 🚀 Featured project
 
 **[Enterprise Agentic AI Assistant](https://github.com/anoj-thilina-perera/orysys-ai-assistant)**: a multi-agent system built with LangGraph (supervisor, retrieval, research and response agents) on an async FastAPI back end that streams responses. It uses Pinecone hybrid search with role-based access filters, JWT authentication, an MCP server, prompt-injection guards, LangSmith tracing and 287 unit tests.
+
+---
+
+## 🧩 Projects under Zion Tech
+
+Tools I design, build and maintain under my own brand, Zion Tech, in my own time. Both are free on the Visual Studio Marketplace.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/zion-docs/logo.png" width="56" height="56" alt="Zion Docs icon">
+
+### Zion Docs
+
+**Open Word, Excel, PowerPoint and PDF files inside VS Code, and write Markdown like in a word processor.**
+
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-007ACC)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-docs)
+[![Source on GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/anoj-thilina-perera/zion-docs)
+![MIT licence](https://img.shields.io/badge/licence-MIT-2ea44f)
+
+- Added colour and formatting tools to the Markdown editor, and removed the ads and telemetry.
+- Fixed long-standing bugs: Markdown saves no longer rewrite untouched lines, and password-protected zip, rar and 7z archives open.
+- Automated releases: GitHub Actions builds and tests each version, then publishes it to the Marketplace with OIDC trusted publishing after a manual approval.
+
+A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) by Weijan Chen.
+
+<img src="assets/zion-docs/markdown-colour-tools.png" width="100%" alt="The Zion Docs Markdown editor with its colour palette open, above callouts, a task list and a table">
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/zion-time-tracker/logo.png" width="56" height="56" alt="Zion Time Tracker icon">
+
+### Zion Time Tracker
+
+**Time tracking for Azure Boards that keeps each work item's Completed Work up to date.**
+
+[![Azure DevOps Marketplace](https://img.shields.io/badge/Azure%20DevOps-Marketplace-0078D4)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-time-tracker)
+
+- Log time from the work item form; the Completed Work field updates itself.
+- Weekly timesheet, and reports by user, project, cost centre or product, with CSV export and a utilisation view of logged against expected hours.
+- All data stays in the customer's own Azure DevOps organisation, with backup and restore and a dark mode.
+
+<img src="assets/zion-time-tracker/report.png" width="100%" alt="The Zion Time Tracker report with filters, summary cards and hours by cost centre and product, using sample data">
+
+</td>
+</tr>
+</table>
 
 ---
 
