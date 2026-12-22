@@ -41,13 +41,9 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 
 ---
 
-## 🧩 Projects under Zion Tech
+## 🧩 Projects
 
 Tools I design, build and maintain under my own brand, Zion Tech, in my own time. All are free on the Visual Studio Marketplace.
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 <img src="assets/zion-docs/logo.png" width="56" height="56" alt="Zion Docs icon">
 
@@ -67,9 +63,6 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 
 <img src="assets/zion-docs/markdown-colour-tools.png" width="100%" alt="The Zion Docs Markdown editor with its colour palette open, above callouts, a task list and a table">
 
-</td>
-<td width="50%" valign="top">
-
 <img src="assets/zion-time-tracker/logo.png" width="56" height="56" alt="Zion Time Tracker icon">
 
 ### Zion Time Tracker
@@ -83,11 +76,6 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 - All data stays in the customer's own Azure DevOps organisation, with backup and restore and a dark mode.
 
 <img src="assets/zion-time-tracker/report.png" width="100%" alt="The Zion Time Tracker report with filters, summary cards and hours by cost centre and product, using sample data">
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 <img src="assets/zion-mail-viewer/logo.png" width="56" height="56" alt="Zion Mail Viewer icon">
 
@@ -103,14 +91,7 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 - Built for safety: email HTML is cleaned and sandboxed so scripts never run, internet pictures stay blocked until you allow them, and links show their real address before opening.
 - Written from scratch in TypeScript, with unit tests and the same approval-gated release pipeline.
 
-</td>
-<td width="50%" valign="top">
-
 <img src="assets/zion-mail-viewer/email.png" width="100%" alt="An email opened in Zion Mail Viewer, with its sender, three attachments, a privacy banner and the formatted message, using made-up people">
-
-</td>
-</tr>
-</table>
 
 ---
 
