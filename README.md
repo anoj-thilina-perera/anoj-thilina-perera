@@ -7,7 +7,7 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-thilina--perera-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thilina-perera)
 ![Location](https://img.shields.io/badge/Based%20in-Sri%20Lanka-2ea44f)
 ![Experience](https://img.shields.io/badge/Experience-15%2B%20years-6f42c1)
-[![Zion Tech](https://img.shields.io/badge/Zion%20Tech-my%20extensions-E95109)](https://marketplace.visualstudio.com/publishers/zion-tech)
+[![Zion Tech](https://img.shields.io/badge/Zion%20Tech-tech.zionsl.com-E95109)](https://tech.zionsl.com)
 
 ---
 
@@ -43,7 +43,7 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 
 ## 🧩 Projects
 
-Tools I design, build and maintain under my own brand, Zion Tech, in my own time. All are free on the Visual Studio Marketplace.
+Tools I design, build and maintain under my own brand, [Zion Tech](https://tech.zionsl.com), in my own time. All are free on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/publishers/zion-tech), and the VS Code extensions are on [Open VSX](https://open-vsx.org/namespace/zion-tech) too.
 
 <img src="assets/zion-docs/logo.png" width="56" height="56" alt="Zion Docs icon">
 
@@ -52,12 +52,14 @@ Tools I design, build and maintain under my own brand, Zion Tech, in my own time
 **Open Word, Excel, PowerPoint and PDF files inside VS Code, and write Markdown like in a word processor.**
 
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-007ACC)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-docs)
+[![Open VSX](https://img.shields.io/badge/Open%20VSX-Registry-a60ee5)](https://open-vsx.org/extension/zion-tech/zion-docs)
+[![Website](https://img.shields.io/badge/website-tech.zionsl.com-E95109)](https://tech.zionsl.com/zion-docs/)
 [![Source on GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/anoj-thilina-perera/zion-docs)
 ![MIT licence](https://img.shields.io/badge/licence-MIT-2ea44f)
 
 - Added colour and formatting tools to the Markdown editor, and removed the ads and telemetry.
 - Fixed long-standing bugs: Markdown saves no longer rewrite untouched lines, and password-protected zip, rar and 7z archives open.
-- Automated releases: GitHub Actions builds and tests each version, then publishes it to the Marketplace with OIDC trusted publishing after a manual approval.
+- Automated releases: GitHub Actions builds and tests each version, then publishes it to the Marketplace and Open VSX with OIDC trusted publishing after a manual approval.
 
 A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) by Weijan Chen.
 
@@ -70,12 +72,14 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 **Time tracking for Azure Boards that keeps each work item's Completed Work up to date.**
 
 [![Azure DevOps Marketplace](https://img.shields.io/badge/Azure%20DevOps-Marketplace-0078D4)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-time-tracker)
+[![Website](https://img.shields.io/badge/website-tech.zionsl.com-E95109)](https://tech.zionsl.com/time-tracker/)
 
 - Log time from the work item form; the Completed Work field updates itself.
-- Weekly timesheet, and reports by user, project, cost centre or product, with CSV export and a utilisation view of logged against expected hours.
+- Change history on each work item: who edited or deleted an entry, when, and the old and new values.
+- Its own Time Tracking menu, with a weekly timesheet, and reports by user, project, cost centre or product, with CSV export and a utilisation view of logged against expected hours.
 - All data stays in the customer's own Azure DevOps organisation, with backup and restore and a dark mode.
 
-<img src="assets/zion-time-tracker/report.png" width="100%" alt="The Zion Time Tracker report with filters, summary cards and hours by cost centre and product, using sample data">
+<img src="assets/zion-time-tracker/report.png" width="100%" alt="The Zion Time Tracker Time Report page with filters, summary cards and hours by cost centre and product, using sample data">
 
 <img src="assets/zion-mail-viewer/logo.png" width="56" height="56" alt="Zion Mail Viewer icon">
 
@@ -84,6 +88,8 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 **Read `.eml` and Outlook `.msg` email files inside VS Code, safely.**
 
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-007ACC)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-mail-viewer)
+[![Open VSX](https://img.shields.io/badge/Open%20VSX-Registry-a60ee5)](https://open-vsx.org/extension/zion-tech/zion-mail-viewer)
+[![Website](https://img.shields.io/badge/website-tech.zionsl.com-E95109)](https://tech.zionsl.com/mail-viewer/)
 [![Source on GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/anoj-thilina-perera/zion-mail-viewer)
 ![MIT licence](https://img.shields.io/badge/licence-MIT-2ea44f)
 
