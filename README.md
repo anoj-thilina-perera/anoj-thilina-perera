@@ -35,15 +35,9 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 **[Enterprise Agentic AI Assistant](https://github.com/anoj-thilina-perera/orysys-ai-assistant)**: a multi-agent system built with LangGraph (supervisor, retrieval, research and response agents) on an async FastAPI back end that streams responses. It uses Pinecone hybrid search with role-based access filters, JWT authentication, an MCP server, prompt-injection guards, LangSmith tracing and 287 unit tests.
-
----
-
-## 🧩 Projects
-
-Tools I design, build and maintain under my own brand, [Zion Tech](https://tech.zionsl.com), in my own time. All are free on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/publishers/zion-tech), and the VS Code extensions are on [Open VSX](https://open-vsx.org/namespace/zion-tech) too.
 
 <img src="assets/zion-docs/logo.png" width="56" height="56" alt="Zion Docs icon">
 
@@ -51,11 +45,9 @@ Tools I design, build and maintain under my own brand, [Zion Tech](https://tech.
 
 **Open Word, Excel, PowerPoint and PDF files inside VS Code, and write Markdown like in a word processor.**
 
-[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-007ACC)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-docs)
-[![Open VSX](https://img.shields.io/badge/Open%20VSX-Registry-a60ee5)](https://open-vsx.org/extension/zion-tech/zion-docs)
-[![Website](https://img.shields.io/badge/website-tech.zionsl.com-E95109)](https://tech.zionsl.com/zion-docs/)
-[![Source on GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/anoj-thilina-perera/zion-docs)
-![MIT licence](https://img.shields.io/badge/licence-MIT-2ea44f)
+**Store:** [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-docs) · [Open VSX](https://open-vsx.org/extension/zion-tech/zion-docs)<br>
+**Website:** [tech.zionsl.com/zion-docs](https://tech.zionsl.com/zion-docs/)<br>
+**Source:** [github.com/anoj-thilina-perera/zion-docs](https://github.com/anoj-thilina-perera/zion-docs) (MIT licence)
 
 - Added colour and formatting tools to the Markdown editor, and removed the ads and telemetry.
 - Fixed long-standing bugs: Markdown saves no longer rewrite untouched lines, and password-protected zip, rar and 7z archives open.
@@ -71,8 +63,8 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 
 **Time tracking for Azure Boards that keeps each work item's Completed Work up to date.**
 
-[![Azure DevOps Marketplace](https://img.shields.io/badge/Azure%20DevOps-Marketplace-0078D4)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-time-tracker)
-[![Website](https://img.shields.io/badge/website-tech.zionsl.com-E95109)](https://tech.zionsl.com/time-tracker/)
+**Store:** [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-time-tracker)<br>
+**Website:** [tech.zionsl.com/time-tracker](https://tech.zionsl.com/time-tracker/)
 
 - Log time from the work item form; the Completed Work field updates itself.
 - Change history on each work item: who edited or deleted an entry, when, and the old and new values.
@@ -87,11 +79,9 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 
 **Read `.eml` and Outlook `.msg` email files inside VS Code, safely.**
 
-[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-007ACC)](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-mail-viewer)
-[![Open VSX](https://img.shields.io/badge/Open%20VSX-Registry-a60ee5)](https://open-vsx.org/extension/zion-tech/zion-mail-viewer)
-[![Website](https://img.shields.io/badge/website-tech.zionsl.com-E95109)](https://tech.zionsl.com/mail-viewer/)
-[![Source on GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/anoj-thilina-perera/zion-mail-viewer)
-![MIT licence](https://img.shields.io/badge/licence-MIT-2ea44f)
+**Store:** [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=zion-tech.zion-mail-viewer) · [Open VSX](https://open-vsx.org/extension/zion-tech/zion-mail-viewer)<br>
+**Website:** [tech.zionsl.com/mail-viewer](https://tech.zionsl.com/mail-viewer/)<br>
+**Source:** [github.com/anoj-thilina-perera/zion-mail-viewer](https://github.com/anoj-thilina-perera/zion-mail-viewer) (MIT licence)
 
 - Shows the sender, recipients, formatted message and attachments; attached emails open in the viewer too.
 - Built for safety: email HTML is cleaned and sandboxed so scripts never run, internet pictures stay blocked until you allow them, and links show their real address before opening.
