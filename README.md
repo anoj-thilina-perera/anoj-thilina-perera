@@ -37,7 +37,7 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 
 ## 🚀 Featured projects
 
-**[Enterprise Agentic AI Assistant](https://github.com/anoj-thilina-perera/orysys-ai-assistant)**: a multi-agent system built with LangGraph (supervisor, retrieval, research and response agents) on an async FastAPI back end that streams responses. It uses Pinecone hybrid search with role-based access filters, JWT authentication, an MCP server, prompt-injection guards, LangSmith tracing and 287 unit tests.
+**Enterprise Agentic AI Assistant**: a multi-agent system built with LangGraph (supervisor, retrieval, research and response agents) on an async FastAPI back end that streams responses. It uses Pinecone hybrid search with role-based access filters, JWT authentication, an MCP server, prompt-injection guards, LangSmith tracing and 287 unit tests.
 
 <img src="assets/zion-docs/logo.png" width="56" height="56" alt="Zion Docs icon">
 
@@ -95,10 +95,10 @@ A maintained fork of [Office Viewer](https://github.com/cweijan/vscode-office) b
 
 | Role | Company | Period |
 | --- | --- | --- |
-| Software Engineering Lead | Hayleys Advantis Ltd | Apr 2026 – Present |
+| Software Engineering Lead | Hayleys Advantis Ltd | Apr 2026 – Dec 2026 |
 | Associate Software Engineering Lead | Hayleys Advantis Ltd | Apr 2025 – Apr 2026 |
-| Senior Software Engineer | Hayleys Advantis Ltd | Sep 2022 – Apr 2025 |
-| IT Consultant / Developer | Freelance | Jan 2020 – Sep 2022 |
+| Senior Software Engineer | Hayleys Advantis Ltd | Sep 2021 – Apr 2025 |
+| IT Consultant / Developer | Freelance | Jan 2020 – Sep 2021 |
 | Technology Manager | Digiteq Solutions (Pvt) Ltd | Oct 2017 – Jan 2020 |
 | Software Development Lead | Digiteq Solutions (Pvt) Ltd | Apr 2015 – Oct 2017 |
 | Software Engineer | Digiteq Solutions (Pvt) Ltd | Feb 2013 – Mar 2015 |
