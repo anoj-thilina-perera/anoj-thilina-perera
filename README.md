@@ -2,7 +2,7 @@
 
 ### Software Engineering Lead · .NET & Azure · AI · Finance & ERP Systems
 
-I've spent 15+ years designing and building enterprise platforms in logistics, finance and manufacturing, and 6+ years leading engineering teams. I set architecture for multiple product teams, look after Azure cloud and CI/CD, and stay hands-on with design, code review and DevOps. I also use AI to cut out manual work and improve data accuracy.
+I've spent 15+ years designing and building enterprise platforms in logistics, finance and manufacturing, and 6+ years leading engineering teams. Most recently I set architecture for multiple product teams, looked after Azure cloud and CI/CD, and stayed hands-on with design, code review and DevOps. I also use AI to cut out manual work and improve data accuracy.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-thilina--perera-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thilina-perera)
 ![Location](https://img.shields.io/badge/Based%20in-Sri%20Lanka-2ea44f)
@@ -28,7 +28,7 @@ I've spent 15+ years designing and building enterprise platforms in logistics, f
 ## ⭐ Highlights
 
 - Rebuilt a legacy VB6 finance ERP on modern .NET as a multi-company platform for **five companies** (AR, AP, Cash Book, GL and bank reconciliation), with a **zero-downtime cutover**. It is still in production.
-- Lead **three product teams (~10 engineers)** and oversee **20+ CI/CD pipelines** in Azure DevOps, with Dev, QA, UAT and Production environments.
+- Led **three product teams (~10 engineers)** and oversaw **20+ CI/CD pipelines** in Azure DevOps, with Dev, QA, UAT and Production environments.
 - Delivered an **AI invoice-extraction tool** that handles **~500 invoices a day**.
 - Set up shared authentication with **Keycloak and Entra ID SSO**, containerised with Docker and provisioned with Terraform.
 - Introduced engineering standards, including OWASP practices, a pull-request review checklist and guardrails for AI-assisted coding.
